@@ -3,19 +3,16 @@
 import Link from "next/link";
 import ExperienceCard from "@/components/ExperienceCard";
 import { experiences } from "@/data/experience";
-import { useLanguage } from "@/components/LanguageProvider";
 
 export default function ExperiencePage() {
-  const { t } = useLanguage();
-
   return (
     <main className="info-page">
       <Link href="/" className="back-button">
-        {t("backHome")}
+        Back to Home
       </Link>
 
       <header className="info-header">
-        <h1>{t("experience")}</h1>
+        <h1>Organization &amp; Volunteer</h1>
       </header>
 
       <section className="experience-grid">

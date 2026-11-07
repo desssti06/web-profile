@@ -5,13 +5,11 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { use } from "react";
 import { projects, roles } from "@/data/projects";
-import { useLanguage } from "@/components/LanguageProvider";
 
 export default function ProjectDetail({
   params,
 }) {
   const { slug } = use(params);
-  const { t } = useLanguage();
 
   const project = projects.find((item) => item.slug === slug);
 
@@ -24,7 +22,7 @@ export default function ProjectDetail({
   return (
     <main className="project-detail">
       <Link href={`/roles/${project.role}`} className="back-button">
-        {t("backProjects")}
+        Back to Projects
       </Link>
 
       <section className="project-hero">
@@ -41,7 +39,7 @@ export default function ProjectDetail({
             rel="noreferrer"
             className="github-button"
           >
-            {t("viewGithub")}
+            View on GitHub
           </a>
         </div>
 
@@ -59,13 +57,13 @@ export default function ProjectDetail({
       <section className="project-detail-grid">
         <aside className="project-sidebar">
           <div>
-            <span>{t("role")}</span>
+            <span>Role</span>
 
             <p>{roleTitle}</p>
           </div>
 
           <div>
-            <span>{t("techStack")}</span>
+            <span>Tech Stack</span>
 
             <div className="tech-list">
               {project.tech.map((tech) => (
@@ -79,7 +77,7 @@ export default function ProjectDetail({
           <section>
             <span className="detail-number">01</span>
 
-            <h2>{t("contribution")}</h2>
+            <h2>My Contribution</h2>
 
             <ul className="contribution-list">
               {project.contribution.map((item) => (

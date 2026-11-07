@@ -6,18 +6,16 @@ import RoleCards from "@/components/RoleCards";
 import Contact from "@/components/Contact";
 import ExperienceCard from "@/components/ExperienceCard";
 import { experiences } from "@/data/experience";
-import { useLanguage } from "@/components/LanguageProvider";
 
 export default function Home() {
-  const { t } = useLanguage();
   const education = [
     {
-      date: t("educationDateCurrent"),
+      date: "August 2022 - Present",
       institution: "Institut Teknologi Kalimantan",
       title: "Informatika",
     },
     {
-      date: t("educationDatePast"),
+      date: "July 2019 - May 2022",
       institution: "SMK Negeri 1 Balikpapan",
       title: "Rekayasa Perangkat Lunak",
     },
@@ -32,7 +30,7 @@ export default function Home() {
 
       <section id="education" className="info-page">
         <header className="info-header">
-          <h1>{t("education")}</h1>
+          <h1>Education</h1>
         </header>
 
         <div className="education-timeline">
@@ -53,7 +51,7 @@ export default function Home() {
 
       <section id="experience" className="info-page">
         <header className="info-header">
-          <h1>{t("experience")}</h1>
+          <h1>Organization &amp; Volunteer</h1>
         </header>
 
         <div className="experience-grid">

@@ -1,17 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import { useLanguage } from "./LanguageProvider";
 
 export default function Hero() {
-  const { t } = useLanguage();
-
   return (
     <section className="hero">
       <div className="hero-content">
 
         <p className="eyebrow">
-          {t("hello")}
+          Hello, I am
         </p>
 
         <h1>
@@ -23,15 +20,15 @@ export default function Hero() {
         <div className="hero-line" />
 
         <h2>
-          {t("heroRole")}
+          AI Engineer, Data Analyst &amp; Frontend Developer
         </h2>
 
         <p className="hero-description">
-          {t("heroDescription")}
+          I’m passionate about AI, data, and web development. I like exploring new technologies, working on real-world projects, and turning what I learn into something meaningful.
         </p>
 
         <a href="\CV_Desti Nur Irawati.pdf" target="_blank" rel="noreferrer" className="cv-button">
-          {t("viewCv")}
+          View CV
         </a>
 
       </div>

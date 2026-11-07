@@ -1,23 +1,21 @@
 "use client";
 
 import Link from "next/link";
-import { useLanguage } from "@/components/LanguageProvider";
 
 export default function EducationPage() {
-  const { t } = useLanguage();
   const education = [
-    { date: t("educationDateCurrent"), institution: "Institut Teknologi Kalimantan", title: "Informatika" },
-    { date: t("educationDatePast"), institution: "SMK Negeri 1 Balikpapan", title: "Rekayasa Perangkat Lunak" },
+    { date: "August 2022 - Present", institution: "Institut Teknologi Kalimantan", title: "Informatika" },
+    { date: "July 2019 - May 2022", institution: "SMK Negeri 1 Balikpapan", title: "Rekayasa Perangkat Lunak" },
   ];
 
   return (
     <main className="info-page">
       <Link href="/" className="back-button">
-        {t("backHome")}
+        Back to Home
       </Link>
 
       <header className="info-header">
-        <h1>{t("education")}</h1>
+        <h1>Education</h1>
       </header>
 
       <section className="education-timeline">

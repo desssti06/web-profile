@@ -5,11 +5,9 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { use } from "react";
 import { projects, roles } from "@/data/projects";
-import { useLanguage } from "@/components/LanguageProvider";
 
 export default function RolePage({ params }) {
   const { role } = use(params);
-  const { t } = useLanguage();
 
   if (!(role in roles)) {
     notFound();
@@ -27,7 +25,7 @@ export default function RolePage({ params }) {
     <main className="role-page">
 
       <Link href="/" className="back-button">
-        {t("backRoles")}
+        Back to Roles
       </Link>
 
       <section className="role-header">
@@ -42,7 +40,7 @@ export default function RolePage({ params }) {
         </p>
 
         <div className="project-count">
-          {roleProjects.length} {t("projects")}
+          {roleProjects.length} Projects
         </div>
 
       </section>
@@ -72,7 +70,7 @@ export default function RolePage({ params }) {
               </div>
 
               <span className="project-detail-link">
-                {t("viewDetails")}
+                View Details
               </span>
             </div>
 

@@ -1,19 +1,16 @@
 import RoleCard from "./RoleCard";
 import { roles } from "@/data/projects";
-import { useLanguage } from "./LanguageProvider";
 
 export default function RoleCards() {
-  const { t } = useLanguage();
-
   return (
     <section id="work" className="roles-section">
 
       <h2 className="section-title">
-        {t("exploreWork")}
+        Explore My Work
       </h2>
 
       <p className="section-description">
-        {t("choosePath")}
+        Choose a path to see my selected projects in each field.
       </p>
 
       <div className="roles-grid">

@@ -12,9 +12,26 @@ export const experiences = [
       "Mendukung pelaksanaan kegiatan internal organisasi.",
     ],
     gallery: [
-      { label: "ACTIVITY 01", title: "Rapat dan koordinasi departemen" },
-      { label: "ACTIVITY 02", title: "Kegiatan internal himpunan" },
-      { label: "ACTIVITY 03", title: "Kolaborasi bersama anggota" },
+      {
+        label: "ACTIVITY 01",
+        title: "Rapat dan koordinasi departemen",
+        image: "/experience-preview/HMIF/HMIF%20DOC%20(1).JPG",
+      },
+      {
+        label: "ACTIVITY 02",
+        title: "Kegiatan internal himpunan",
+        image: "/experience-preview/HMIF/HMIF%20DOC%20(2).jpg",
+      },
+      {
+        label: "ACTIVITY 03",
+        title: "Kolaborasi bersama anggota",
+        image: "/experience-preview/HMIF/HMIF%20DOC%20(3).jpg",
+      },
+      {
+        label: "ACTIVITY 04",
+        title: "Kegiatan himpunan",
+        image: "/experience-preview/HMIF/WhatsApp%20Image%202026-10-31%20at%206.29.08%20PM.jpeg",
+      },
     ],
   },
   {
@@ -30,9 +47,31 @@ export const experiences = [
       "Berkolaborasi dengan tim untuk mempersiapkan kegiatan.",
     ],
     gallery: [
-      { label: "ACTIVITY 01", title: "Persiapan kegiatan" },
-      { label: "ACTIVITY 02", title: "Pendampingan peserta" },
-      { label: "ACTIVITY 03", title: "Dokumentasi kegiatan" },
+      {
+        label: "ACTIVITY 01",
+        title: "Persiapan kegiatan",
+        image: "/experience-preview/PEMANDU/PEMANDU%20DOC%20(1).jpeg",
+      },
+      {
+        label: "ACTIVITY 02",
+        title: "Pendampingan peserta",
+        image: "/experience-preview/PEMANDU/PEMANDU%20DOC%20(1).jpg",
+      },
+      {
+        label: "ACTIVITY 03",
+        title: "Koordinasi kegiatan",
+        image: "/experience-preview/PEMANDU/PEMANDU%20DOC%20(3).jpeg",
+      },
+      {
+        label: "ACTIVITY 04",
+        title: "Pendampingan peserta",
+        image: "/experience-preview/PEMANDU/PEMANDU%20DOC%20(4).jpeg",
+      },
+      {
+        label: "ACTIVITY 05",
+        title: "Dokumentasi kegiatan",
+        image: "/experience-preview/PEMANDU/PEMANDU%20DOC%20(5).jpeg",
+      },
     ],
   },
   {
@@ -70,9 +109,36 @@ export const experiences = [
       "Mendukung koordinasi internal melalui penyampaian informasi dan kebutuhan administrasi antaranggota panitia.",
     ],
     gallery: [
-      { label: "ACTIVITY 01", title: "Administrasi kepanitiaan" },
-      { label: "ACTIVITY 02", title: "Rapat dan notulensi" },
-      { label: "ACTIVITY 03", title: "Dokumentasi kegiatan" },
+      {
+        label: "ACTIVITY 01",
+        title: "Administrasi kepanitiaan",
+        image: "/experience-preview/INFINITE%20VOL%203/INFINITE%20(1).jpeg",
+      },
+      {
+        label: "ACTIVITY 02",
+        title: "Rapat dan notulensi",
+        image: "/experience-preview/INFINITE%20VOL%203/INFINITE%20(1).JPG",
+      },
+      {
+        label: "ACTIVITY 03",
+        title: "Koordinasi panitia",
+        image: "/experience-preview/INFINITE%20VOL%203/INFINITE%20(2).jpeg",
+      },
+      {
+        label: "ACTIVITY 04",
+        title: "Dokumentasi kegiatan",
+        image: "/experience-preview/INFINITE%20VOL%203/INFINITE%20(2).JPG",
+      },
+      {
+        label: "ACTIVITY 05",
+        title: "Pelaksanaan acara",
+        image: "/experience-preview/INFINITE%20VOL%203/INFINITE%20(3).JPG",
+      },
+      {
+        label: "ACTIVITY 06",
+        title: "Kegiatan kepanitiaan",
+        image: "/experience-preview/INFINITE%20VOL%203/INFINITE%20(4).JPG",
+      },
     ],
   },
   {
@@ -93,9 +159,21 @@ export const experiences = [
       "Memastikan area Expo tetap tertata, kondusif, dan kegiatan berjalan sesuai rencana.",
     ],
     gallery: [
-      { label: "ACTIVITY 01", title: "Penataan area Expo" },
-      { label: "ACTIVITY 02", title: "Koordinasi peserta Expo" },
-      { label: "ACTIVITY 03", title: "Pelaksanaan ITK Open House" },
+      {
+        label: "ACTIVITY 01",
+        title: "Penataan area Expo",
+        image: "/experience-preview/ITK%20OPEN%20HOUSE/ITK%20OH%20DOC%20(1).jpeg",
+      },
+      {
+        label: "ACTIVITY 02",
+        title: "Pelaksanaan ITK Open House",
+        image: "/experience-preview/ITK%20OPEN%20HOUSE/ITK%20OH%20DOC%20(2).jpeg",
+      },
+      {
+        label: "ACTIVITY 03",
+        title: "Kegiatan Expo",
+        image: "/experience-preview/ITK%20OPEN%20HOUSE/ITK%20OH%20DOC%20(3).jpeg",
+      },
     ],
   },
 ];

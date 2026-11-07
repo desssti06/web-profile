@@ -1,20 +1,16 @@
-import { useLanguage } from "./LanguageProvider";
-
 export default function Contact() {
-  const { t } = useLanguage();
-
   return (
     <section id="contact" className="contact-section">
       <div className="contact-panel">
-        <h2>{t("contactTitle")}</h2>
+        <h2>Let&apos;s Build Something Together</h2>
 
         <p>
-          {t("contactDescription")}
+          I&apos;m open to opportunities, collaborations, and interesting projects in AI, Machine Learning, and Software Engineering.
         </p>
 
         <div className="contact-links">
           <a href="mailto:destinuriarawati06@gmail.com" className="contact-link contact-link-primary">
-            {t("emailMe")}
+            Email Me
           </a>
           <a href="https://www.linkedin.com/in/desti-nur-irawati-498319333/" target="_blank" rel="noreferrer" className="contact-link">
             LinkedIn
