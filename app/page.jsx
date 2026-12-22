@@ -29,35 +29,35 @@ export default function Home() {
 
       <Hero />
 
-      <section id="education" className="info-page">
-        <header className="info-header">
+      <section id="education" className="split-section">
+        <header className="split-aside">
           <p className="section-kicker">Background</p>
-          <h1>Education</h1>
+          <h2 className="section-title">Education</h2>
         </header>
 
-        <div className="education-timeline">
+        <ol className="edu-list">
           {education.map((item) => (
-            <div key={item.date} className="education-item">
-              <div className="timeline-date">{item.date}</div>
-              <div className="education-institution">{item.institution}</div>
-
-              <div className="timeline-card">
-                <h2>{item.title}</h2>
-              </div>
-            </div>
+            <li key={item.date} className="edu-row">
+              <span className="edu-date">{item.date}</span>
+              <span className="edu-school">{item.institution}</span>
+              <span className="edu-major">{item.title}</span>
+            </li>
           ))}
-        </div>
+        </ol>
       </section>
 
       <RoleCards />
 
-      <section id="experience" className="info-page">
-        <header className="info-header">
+      <section id="experience" className="split-section">
+        <header className="split-aside">
           <p className="section-kicker">Beyond the code</p>
-          <h1>Organization &amp; Volunteer</h1>
+          <h2 className="section-title">Organization &amp; Volunteer</h2>
+          <p className="section-description">
+            Leadership, committee work, and volunteering alongside my studies.
+          </p>
         </header>
 
-        <div className="experience-grid">
+        <div className="exp-list">
           {experiences.map((item) => (
             <ExperienceCard
               key={item.slug}

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowDown, FileText } from "lucide-react";
+import { ArrowDown, FileText, MapPin, Sparkles } from "lucide-react";
 
 const skills = [
   "Machine Learning",
@@ -27,25 +27,26 @@ function SkillGroup({ hidden }) {
 
 export default function Hero() {
   return (
-    <>
-      <section className="hero">
-        <div className="hero-content">
-          <p className="eyebrow">
-            <span className="status-dot" aria-hidden="true" />
-            Hello, I am
-          </p>
+    <section className="bento-hero" aria-label="Introduction">
+      <div className="tile tile-intro">
+        <p className="eyebrow">
+          <span className="status-dot" aria-hidden="true" />
+          Hello, I am
+        </p>
 
-          <h1>
-            DESTI
-            <br />
-            <span>NUR IRAWATI</span>
-          </h1>
+        <h1 className="bento-name">
+          Desti
+          <br />
+          <span>Nur Irawati</span>
+        </h1>
 
-          <h2>AI Engineer, Data Analyst &amp; Frontend Developer</h2>
-
-          <p className="hero-description">
-            I&apos;m passionate about AI, data, and web development. I like exploring new technologies, working on real-world projects, and turning what I learn into something meaningful.
-          </p>
+        <div className="intro-bottom">
+          <div className="flex flex-col gap-3">
+            <h2 className="intro-role">AI Engineer, Data Analyst &amp; Frontend Developer</h2>
+            <p className="intro-description">
+              I&apos;m passionate about AI, data, and web development. I like exploring new technologies, working on real-world projects, and turning what I learn into something meaningful.
+            </p>
+          </div>
 
           <div className="hero-actions">
             <a href="/CV_Desti Nur Irawati.pdf" target="_blank" rel="noreferrer" className="cv-button">
@@ -58,36 +59,42 @@ export default function Hero() {
             </a>
           </div>
         </div>
+      </div>
 
-        <div className="hero-visual">
-          <div className="hero-circle" aria-hidden="true" />
+      <div className="tile tile-photo">
+        <Image
+          src="/images/foto2.png"
+          alt="Portrait of Desti Nur Irawati"
+          width={680}
+          height={780}
+          priority
+          className="tile-photo-img"
+        />
+        <span className="tile-photo-tag">AI · Data · Web</span>
+      </div>
 
-          <Image
-            src="/images/foto2.png"
-            alt="Portrait of Desti Nur Irawati"
-            width={680}
-            height={780}
-            priority
-            className="hero-photo"
-          />
-
-          <div className="hero-badge hero-badge-top">
-            <strong>Informatika</strong>
-            <small>Institut Teknologi Kalimantan</small>
-          </div>
-
-          <div className="hero-badge hero-badge-bottom">
-            <strong>AI · Data · Web</strong>
-          </div>
+      <div className="tile tile-status">
+        <Sparkles size={22} aria-hidden="true" />
+        <div className="flex flex-col gap-1">
+          <strong>Open to opportunities</strong>
+          <span>AI, Machine Learning &amp; Software Engineering</span>
         </div>
-      </section>
+      </div>
 
-      <div className="marquee" aria-label="Skills">
+      <div className="tile tile-location">
+        <MapPin size={22} aria-hidden="true" />
+        <div className="flex flex-col gap-1">
+          <span>Based in</span>
+          <strong>Balikpapan, Indonesia</strong>
+        </div>
+      </div>
+
+      <div className="tile tile-marquee" aria-label="Skills">
         <div className="marquee-track">
           <SkillGroup />
           <SkillGroup hidden />
         </div>
       </div>
-    </>
+    </section>
   );
 }
