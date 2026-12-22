@@ -1,14 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --ink: #0b1033;
-  --paper: #f4f5fa;
+  --ink: #1d1b22;
+  --paper: #f6f6f2;
   --surface: #ffffff;
-  --cobalt: #2b3cff;
-  --pink: #ff9bd2;
+  --cobalt: #7f63d0;
+  --pink: #eda26b;
+  --grad: linear-gradient(100deg, #9b7fdb 0%, #c58fae 50%, #eda26b 100%);
+  --grad-soft: linear-gradient(160deg, #ece4fb 0%, #fbe3ee 50%, #fde6d6 100%);
 
-  --ink-soft: rgb(11 16 51 / 0.66);
-  --ink-faint: rgb(11 16 51 / 0.1);
+  --ink-soft: rgb(29 27 34 / 0.66);
+  --ink-faint: rgb(29 27 34 / 0.1);
   --on-cobalt-soft: rgb(255 255 255 / 0.78);
 
   --radius: 1.5rem;
@@ -310,7 +312,7 @@ a {
   height: 0.55rem;
   border-radius: 999px;
   background: var(--cobalt);
-  box-shadow: 0 0 0 4px rgb(43 60 255 / 0.18);
+  box-shadow: 0 0 0 4px rgb(127 99 208 / 0.2);
 }
 
 .hero h1 {
@@ -375,7 +377,7 @@ a {
 
 .cv-button,
 .github-button {
-  background: var(--cobalt);
+  background: var(--grad);
   color: var(--surface);
   box-shadow: 4px 4px 0 var(--ink);
 }
@@ -633,7 +635,7 @@ main.info-page > .back-button {
   width: auto;
   margin: 5.5rem 0 0;
   padding: 5rem max(1.5rem, calc((100% - 1180px) / 2));
-  background: var(--cobalt);
+  background: linear-gradient(120deg, #7f63d0 0%, #a8739f 55%, #c9784a 100%);
   color: var(--surface);
   border-block: 2px solid var(--ink);
 }
@@ -1296,7 +1298,7 @@ main.info-page > .back-button {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgb(11 16 51 / 0.85), transparent 55%);
+  background: linear-gradient(to top, rgb(29 27 34 / 0.85), transparent 55%);
 }
 
 .experience-gallery-item:has(.experience-gallery-image) {
@@ -1446,6 +1448,10 @@ main.info-page > .back-button {
 .bento-name span {
   position: relative;
   color: var(--cobalt);
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   white-space: nowrap;
 }
 
@@ -1485,14 +1491,14 @@ main.info-page > .back-button {
 .tile-photo {
   min-height: 26rem;
   overflow: hidden;
-  background: var(--cobalt);
+  background: var(--grad-soft);
 }
 
 .tile-photo::before {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(rgb(255 255 255 / 0.22) 1.5px, transparent 1.5px);
+  background-image: radial-gradient(rgb(127 99 208 / 0.18) 1.5px, transparent 1.5px);
   background-size: 18px 18px;
 }
 
