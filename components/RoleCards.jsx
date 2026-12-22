@@ -5,13 +5,17 @@ export default function RoleCards() {
   return (
     <section id="work" className="roles-section">
 
-      <h2 className="section-title">
-        Explore My Work
-      </h2>
+      <div className="section-heading">
+        <p className="section-kicker">Projects</p>
 
-      <p className="section-description">
-        Choose a path to see my selected projects in each field.
-      </p>
+        <h2 className="section-title">
+          Explore My Work
+        </h2>
+
+        <p className="section-description">
+          Choose a path to see my selected projects in each field.
+        </p>
+      </div>
 
       <div className="roles-grid">
 

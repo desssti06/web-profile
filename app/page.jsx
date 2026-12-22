@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import RoleCards from "@/components/RoleCards";
 import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 import ExperienceCard from "@/components/ExperienceCard";
 import { experiences } from "@/data/experience";
 
@@ -30,6 +31,7 @@ export default function Home() {
 
       <section id="education" className="info-page">
         <header className="info-header">
+          <p className="section-kicker">Background</p>
           <h1>Education</h1>
         </header>
 
@@ -51,6 +53,7 @@ export default function Home() {
 
       <section id="experience" className="info-page">
         <header className="info-header">
+          <p className="section-kicker">Beyond the code</p>
           <h1>Organization &amp; Volunteer</h1>
         </header>
 
@@ -68,6 +71,8 @@ export default function Home() {
       </section>
 
       <Contact />
+
+      <Footer />
 
     </main>
   );

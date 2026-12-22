@@ -2,6 +2,7 @@ export default function Contact() {
   return (
     <section id="contact" className="contact-section">
       <div className="contact-panel">
+        <p className="section-kicker">Contact</p>
         <h2>Let&apos;s Build Something Together</h2>
 
         <p>
