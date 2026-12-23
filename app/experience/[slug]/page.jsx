@@ -33,7 +33,7 @@ export default function ExperienceDetailPage({ params }) {
       {isLeadershipLayout ? (
         <>
           <Link href="/#experience" className="back-button">
-            ← Kembali ke Beranda
+            ← BACK TO EXPERIENCE
           </Link>
 
           <section className="leadership-header">
@@ -97,7 +97,7 @@ export default function ExperienceDetailPage({ params }) {
       ) : (
         <>
           <Link href="/#experience" className="back-button">
-            ← Kembali ke Beranda
+            ← BACK TO EXPERIENCE
           </Link>
 
           <section className="experience-hero">

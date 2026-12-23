@@ -24,7 +24,7 @@ export default function RolePage({ params }) {
   return (
     <main className="role-page">
 
-      <Link href="/" className="back-button">
+      <Link href="/#work" className="back-button">
         Back to Roles
       </Link>
 

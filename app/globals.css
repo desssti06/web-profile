@@ -800,7 +800,7 @@ a {
 .contact-panel h2 {
   margin: 0;
   color: #131b31;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: inherit;
   font-size: clamp(2.2rem, 5vw, 3.1rem);
   line-height: 1.15;
   font-weight: 700;
