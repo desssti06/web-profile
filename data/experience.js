@@ -1,34 +1,118 @@
 export const experiences = [
   {
     slug: "himatika-kepala-departemen",
-    date: "Oktober 2024 - Agustus 2025",
+    layout: "leadership",
+    displayTitle: "Himpunan Mahasiswa Informatika ITK",
+    date: "Oktober 2024 – Agustus 2025",
+    location: "Balikpapan, Indonesia",
     title: "Kepala Departemen Dalam Negeri",
-    organization: "Himpunan Mahasiswa Informatika ITK",
+    category: "Kepemimpinan",
+    organization: "Himpunan Mahasiswa Informatika (HMIF)",
+    institution: "Institut Teknologi Kalimantan",
     description:
-      "Mengelola kegiatan internal organisasi dan membangun koordinasi yang aktif antaranggota.",
+      "Memimpin Departemen Dalam Negeri HMIF ITK pada Kabinet Clarity 2024/2025, dengan fokus pada koordinasi anggota, keharmonisan organisasi, dan tata kelola.",
+    overview:
+      "Menjabat sebagai Kepala Departemen Dalam Negeri Himpunan Mahasiswa Informatika (HMIF ITK), Kabinet Clarity 2024/2025. Bertanggung jawab menjaga keharmonisan organisasi, mengoordinasikan anggota departemen, memfasilitasi forum pengambilan keputusan, serta mendukung tata kelola organisasi dan proses transisi kepemimpinan.",
+    teamDescription:
+      "Memimpin dan mengoordinasikan 10 anggota tim, terdiri atas satu sekretaris, dua staf ahli, dan tujuh staf.",
+    heroImage:
+      "/experience-preview/HMIF/WhatsApp%20Image%202026-10-31%20at%206.29.08%20PM.jpeg",
+    skills: [
+      "Kepemimpinan",
+      "Manajemen Tim",
+      "Komunikasi",
+      "Pemecahan Masalah",
+      "Perencanaan Acara",
+    ],
+    metrics: [
+      { value: "10", label: "Program & Kegiatan" },
+      { value: "10", label: "Anggota Tim yang Dipimpin" },
+      { value: "3", label: "Tanggung Jawab Utama" },
+    ],
     responsibilities: [
-      "Mengkoordinasikan program kerja Departemen Dalam Negeri.",
-      "Membangun komunikasi dan kolaborasi antaranggota himpunan.",
-      "Mendukung pelaksanaan kegiatan internal organisasi.",
+      {
+        title: "Pengelolaan Internal Organisasi",
+        description:
+          "Membangun lingkungan organisasi yang harmonis dengan memperkuat hubungan dan koordinasi antaranggota HMIF.",
+      },
+      {
+        title: "Fasilitasi Pengambilan Keputusan",
+        description:
+          "Memfasilitasi forum pengambilan keputusan untuk membahas persoalan internal dan menetapkan keputusan bersama.",
+      },
+      {
+        title: "Fasilitasi Pemilihan Organisasi",
+        description:
+          "Mendukung pelaksanaan pemilihan umum HMIF agar transisi kepemimpinan berjalan transparan dan adil.",
+      },
+    ],
+    achievements: [
+      "Memimpin dan mengoordinasikan tim departemen yang terdiri atas 10 anggota selama periode organisasi 2024/2025.",
+      "Berhasil memfasilitasi Forum Pengambilan Keputusan HMIF dengan memenuhi seluruh indikator keberhasilan yang ditetapkan.",
+      "Mengoordinasikan Program Jaring Aspirasi, menghimpun masukan mahasiswa, dan memastikan tindak lanjutnya dibahas dalam rapat organisasi.",
+      "Mendukung Pemilihan Umum HMIF serta mencapai ketiga indikator keberhasilan yang ditetapkan, termasuk partisipasi pemilih dan penghitungan suara yang transparan.",
+      "Berkontribusi pada pengembangan organisasi melalui pendidikan legislatif dan inisiatif pelibatan mahasiswa.",
+    ],
+    programs: [
+      {
+        title: "INFINITE Vol. 4",
+        description: "Perayaan hari jadi Informatika dan berbagai perlombaan",
+      },
+      {
+        title: "Welcome Party Staff HMIF",
+        description: "Penyambutan staf baru organisasi",
+      },
+      {
+        title: "Sehat Bersama HMIF",
+        description: "Kegiatan olahraga dan kebersamaan anggota",
+      },
+      {
+        title: "Jaring Aspirasi",
+        description: "Pengumpulan masukan dan aspirasi mahasiswa",
+      },
+      {
+        title: "Sosialisasi AD/ART HMIF",
+        description: "Pengenalan anggaran dasar dan anggaran rumah tangga organisasi",
+      },
+      {
+        title: "Sekolah Legislatif",
+        description: "Pendidikan legislatif dan pengembangan kelembagaan",
+      },
+      {
+        title: "Sekolah Sidang",
+        description: "Pengenalan tata cara persidangan organisasi",
+      },
+      {
+        title: "Syukuran Wisuda HMIF",
+        description: "Apresiasi wisudawan dan ajang mempererat silaturahmi",
+      },
+      {
+        title: "Forum Pengambilan Keputusan",
+        description: "Musyawarah dan pengambilan keputusan organisasi",
+      },
+      {
+        title: "Pemilihan Umum HMIF ITK",
+        description: "Pemilihan ketua dan kepengurusan HMIF ITK",
+      },
     ],
     gallery: [
       {
-        label: "ACTIVITY 01",
+        label: "KEGIATAN 01",
         title: "Rapat dan koordinasi departemen",
         image: "/experience-preview/HMIF/HMIF%20DOC%20(1).JPG",
       },
       {
-        label: "ACTIVITY 02",
+        label: "KEGIATAN 02",
         title: "Kegiatan internal himpunan",
         image: "/experience-preview/HMIF/HMIF%20DOC%20(2).jpg",
       },
       {
-        label: "ACTIVITY 03",
+        label: "KEGIATAN 03",
         title: "Kolaborasi bersama anggota",
         image: "/experience-preview/HMIF/HMIF%20DOC%20(3).jpg",
       },
       {
-        label: "ACTIVITY 04",
+        label: "KEGIATAN 04",
         title: "Kegiatan himpunan",
         image: "/experience-preview/HMIF/WhatsApp%20Image%202026-10-31%20at%206.29.08%20PM.jpeg",
       },

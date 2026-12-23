@@ -22,7 +22,7 @@ export default function ProjectDetail({
   return (
     <main className="project-detail">
       <Link href={`/roles/${project.role}`} className="back-button">
-        Back to Projects
+        ← Kembali ke Proyek
       </Link>
 
       <section className="project-hero">

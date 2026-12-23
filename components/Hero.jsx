@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { ArrowDown, FileText, MapPin, Sparkles } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -19,17 +20,37 @@ export default function Hero() {
 
         <div className="hero-line" />
 
-        <h2>
-          AI Engineer, Data Analyst &amp; Frontend Developer
-        </h2>
-
         <p className="hero-description">
           I’m passionate about AI, data, and web development. I like exploring new technologies, working on real-world projects, and turning what I learn into something meaningful.
         </p>
 
-        <a href="\CV_Desti Nur Irawati.pdf" target="_blank" rel="noreferrer" className="cv-button">
-          View CV
-        </a>
+        <div className="hero-actions">
+          <a href="/CV_Desti Nur Irawati.pdf" target="_blank" rel="noreferrer" className="cv-button">
+            <FileText size={14} aria-hidden="true" />
+            View CV
+          </a>
+          <a href="#work" className="hero-work-button">
+            See my work
+            <ArrowDown size={15} aria-hidden="true" />
+          </a>
+        </div>
+
+        <div className="hero-facts">
+          <div className="hero-fact hero-fact-opportunities">
+            <Sparkles size={18} aria-hidden="true" />
+            <div>
+              <strong>Open to opportunities</strong>
+              <span>AI, Machine Learning &amp; Software Engineering</span>
+            </div>
+          </div>
+          <div className="hero-fact hero-fact-location">
+            <MapPin size={18} aria-hidden="true" />
+            <div>
+              <span>Based in</span>
+              <strong>Balikpapan, Indonesia</strong>
+            </div>
+          </div>
+        </div>
 
       </div>
 

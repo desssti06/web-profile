@@ -3,7 +3,6 @@ export const roles = {
     number: "01",
     title: "AI / MACHINE LEARNING ENGINEER",
     shortTitle: "AI ENGINEER",
-    icon: "🧠",
     description:
       "Building intelligent systems using Machine Learning, Computer Vision, Generative AI, RAG, and Large Language Models.",
   },
@@ -12,7 +11,6 @@ export const roles = {
     number: "02",
     title: "DATA SCIENTIST",
     shortTitle: "DATA SCIENCE",
-    icon: "📊",
     description:
       "Transforming raw data into insights, predictions, and data-driven solutions.",
   },
@@ -21,7 +19,6 @@ export const roles = {
     number: "03",
     title: "FRONTEND / SOFTWARE ENGINEER",
     shortTitle: "FRONTEND",
-    icon: "💻",
     description:
       "Creating interactive, responsive, and functional digital experiences.",
   },
